@@ -1,0 +1,9 @@
+{% extends 'base.html.twig' %}
+
+{% block body %}
+    <h1>{{ movie.title }}</h1>
+    <p><strong>Год выпуска:</strong> {{ movie.year }}</p>
+    <p>{{ movie.description }}</p>
+    <a href="{{ path('movies_index') }}" class="btn btn-secondary">Назад к списку</a>
+    <a href="{{ path('movies_random') }}" class="btn btn-info">Еще один случайный фильм</a>
+{% endblock %}
