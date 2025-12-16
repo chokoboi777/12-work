@@ -10,9 +10,9 @@ class MovieController extends AbstractController
 {
     private array $movies = [
         ['id' => 1, 'title' => 'Inception', 'year' => 2010, 'description' => 'Фильм о подсознании и мечтах.'],
-        ['id' => 2, 'title' => 'The Matrix', 'year' => 1999, 'description' => 'Борьба за выживание в мире виртуальной реальности.'],
+        ['id' => 2, 'title' => 'Star Wars', 'year' => 1980, 'description' => 'Фильм о планетах,космосе,звездых войнах.'],
         ['id' => 3, 'title' => 'Interstellar', 'year' => 2014, 'description' => 'Космическая эпопея о путешествии сквозь червоточины.'],
-        ['id' => 4, 'title' => 'The Godfather', 'year' => 1972, 'description' => 'История семьи мафиози.'],
+        ['id' => 4, 'title' => 'The Fast and the Furious', 'year' => 2000, 'description' => 'Фильм о машинах,смесь гонок и боевиков.'],
     ];
 
     #[Route('/movies', name: 'movies_index')]
